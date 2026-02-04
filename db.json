@@ -1,0 +1,12 @@
+{
+  "movies": [
+    {
+      "title": "Mưa Đỏ",
+      "poster": "https://example.com/mua-do.jpg ",
+      "duration": 120,
+      "category": "Kinh dị",
+      "id": 1
+    }
+  ],
+  "users": []
+}
